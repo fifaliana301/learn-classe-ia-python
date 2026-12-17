@@ -35,9 +35,10 @@ print(df["Product"].value_counts())
 
 # anthor methode : count() , median(), min(), max(), std(), var() : variance
 
-# agg() allows you to apply multiple aggregation functions to one or more columns
-
-# Calculate multiple statistics on Total
+"""
+agg() allows you to apply multiple aggregation functions to one or more columns
+Calculate multiple statistics on Total
+"""
 
 result = df["Total"].agg(["sum", "mean", "min", "max", "count"])
 

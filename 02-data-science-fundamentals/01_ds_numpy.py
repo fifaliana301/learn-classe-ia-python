@@ -46,9 +46,10 @@ array_2d = np.array([
 # print(array_2d[1, 2])  # 16
 # print(array_2d[2, 1])  # 19
 
-# Basic operations on Arrays
-# Element-wise Operations
-# Mathemtical Operations ( +, -, *, /)
+"""Basic operations on Arrays
+Element-wise Operations
+Mathemtical Operations ( +, -, *, /)
+"""
 
 add_tow_arr = nombres + arr_dim
 #print(add_tow_arr)
@@ -59,10 +60,11 @@ print(np.mean(nombres))
 
 # Array Indexing, Slicing, and Reshaping
 
-# Slicing
-# - start: starting index.
-# - stop: ending index (exclusive).
-# - step: interval between elements.
+"""Slicing
+- start: starting index.
+- stop: ending index (exclusive).
+- step: interval between elements.
+"""
 
 values = np.array([10, 20, 30, 40, 50, 60])
 
